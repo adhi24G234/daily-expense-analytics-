@@ -1,0 +1,6 @@
+{
+  "name": "SpendWise",
+  "description": "A high-fidelity daily expense and income analytics dashboard featuring category tracking, budget limits, smart search/filtering, interactive charts, and data export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
